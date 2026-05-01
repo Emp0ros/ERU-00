@@ -1,0 +1,1008 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "751213b8-52ef-4bc1-b2f1-974d3ff47757")
+	(paper "A4")
+	(lib_symbols
+		(symbol "74xGxx:74AHC2G00"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -2.54 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "74AHC2G00"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/74AHC_AHCT2G00.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Dual NAND Gate, High-speed Si-gate CMOS"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "Dual Gate NAND LVC CMOS"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SSOP* VSSOP*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "74AHC2G00_1_1"
+				(arc
+					(start 0 5.08)
+					(mid 5.0579 0)
+					(end 0 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -5.08) (xy -7.62 -5.08) (xy -7.62 5.08) (xy 0 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -15.24 2.54 0)
+					(length 7.62)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 -2.54 0)
+					(length 7.62)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output inverted
+					(at 12.7 0 180)
+					(length 7.62)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "74AHC2G00_2_1"
+				(arc
+					(start 0 5.08)
+					(mid 5.0579 0)
+					(end 0 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -5.08) (xy -7.62 -5.08) (xy -7.62 5.08) (xy 0 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -15.24 2.54 0)
+					(length 7.62)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 -2.54 0)
+					(length 7.62)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output inverted
+					(at 12.7 0 180)
+					(length 7.62)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "74AHC2G00_3_0"
+				(rectangle
+					(start -5.08 -5.08)
+					(end 5.08 5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "74AHC2G00_3_1"
+				(pin power_in line
+					(at 0 10.16 270)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -10.16 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Switch:SW_Nidec_CAS-120A1"
+			(pin_names
+				(offset 1)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "SW"
+				(at 0 4.318 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_Nidec_CAS-120A1"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Button_Switch_SMD:Nidec_Copal_CAS-120A"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.nidec-components.com/e/catalog/switch/cas.pdf"
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Switch, single pole double throw"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "switch single-pole double-throw spdt ON-ON"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "*Nidec?Copal?CAS?120A*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SW_Nidec_CAS-120A1_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.651 0.254) (xy 1.651 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_Nidec_CAS-120A1_1_1"
+				(rectangle
+					(start -3.175 3.81)
+					(end 3.175 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 114.3 56.134)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d64fe248-c15e-4bc2-aa6d-c5fe2d9e6f51")
+	)
+	(wire
+		(pts
+			(xy 114.3 56.134) (xy 77.724 56.134)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1acd812f-71f6-472a-82be-3b0b7a755feb")
+	)
+	(wire
+		(pts
+			(xy 93.218 41.656) (xy 22.606 41.656)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30bac134-d8e8-460b-93bd-afc55dc2ba83")
+	)
+	(wire
+		(pts
+			(xy 142.24 53.594) (xy 142.24 68.326)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4346ce6a-8ddc-4afa-971b-e2513b1eea33")
+	)
+	(wire
+		(pts
+			(xy 103.378 39.116) (xy 114.3 39.116)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c6aea9e-6fc4-4cf1-aedd-8ad68b5aa7df")
+	)
+	(wire
+		(pts
+			(xy 146.558 73.406) (xy 114.3 73.406)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b3cac46-cea3-4806-899e-07704b861a1c")
+	)
+	(wire
+		(pts
+			(xy 142.24 68.326) (xy 146.558 68.326)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e395f93-28fe-4f42-be24-f31183c3e715")
+	)
+	(wire
+		(pts
+			(xy 93.218 29.718) (xy 93.218 36.576)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aae37a8a-f952-4f75-82aa-a09a707074e7")
+	)
+	(wire
+		(pts
+			(xy 22.606 41.656) (xy 22.606 29.718)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0bead98-2182-45aa-a906-4c854dbc4ba7")
+	)
+	(wire
+		(pts
+			(xy 114.3 39.116) (xy 114.3 51.054)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f58060d1-6098-4a34-8a2b-5daf1ac353e4")
+	)
+	(wire
+		(pts
+			(xy 42.926 29.718) (xy 93.218 29.718)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f78e9aaa-87b6-4dec-8729-cfc1749f48a4")
+	)
+	(wire
+		(pts
+			(xy 114.3 73.406) (xy 114.3 56.134)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fac4951f-5fb9-4cdd-85c9-452458ccf705")
+	)
+	(hierarchical_label "EMMC_1_RST"
+		(shape input)
+		(at 142.24 53.594 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4091e4ad-5bd0-47ac-b89c-6ee19db41184")
+	)
+	(hierarchical_label "SB_IN_RST"
+		(shape input)
+		(at 77.724 56.134 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6b0a67cc-1b7d-4c4c-8573-dd1bda105ad1")
+	)
+	(hierarchical_label "EMMC_2_RST"
+		(shape input)
+		(at 174.498 70.866 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "93ff0876-3ca4-4dd7-8873-d9e482b2f500")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 42.926 29.718 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9ff204f0-2164-4cbb-b602-41568770bf36")
+	)
+	(hierarchical_label "VCC"
+		(shape input)
+		(at 22.606 41.656 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b124155d-6ab2-48dc-b8b4-31e9a73dedbe")
+	)
+	(symbol
+		(lib_id "Switch:SW_Nidec_CAS-120A1")
+		(at 98.298 39.116 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2137f42c-9e01-4ee0-851d-1fc8843d9357")
+		(property "Reference" "SW1"
+			(at 97.028 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CJS-1201TA"
+			(at 101.092 33.782 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:Nidec_Copal_CAS-120A"
+			(at 98.298 28.956 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.es/ProductDetail/Nidec-Components/CJS-1201TA?qs=XeJtXLiO41QfqgidPLE%2FmA%3D%3D"
+			(at 98.298 31.496 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 98.298 39.116 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2921632"
+			(at 98.298 39.116 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "0944492b-d974-4fe0-8616-376b79ba4693")
+		)
+		(pin "2"
+			(uuid "783b752a-f5dc-48bb-abdc-d15ca97fa1a6")
+		)
+		(pin "1"
+			(uuid "92ece29a-ebf6-4e5a-b202-f36855340984")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40/e50f6503-eb37-4473-92af-538070d1ac73"
+					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xGxx:74AHC2G00")
+		(at 129.54 53.594 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2f308fce-9c14-4ea7-8d38-00e82ee77add")
+		(property "Reference" "U3"
+			(at 128.016 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SN74AUC2G00DCUR"
+			(at 128.2589 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm"
+			(at 129.54 53.594 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.es/ProductDetail/Texas-Instruments/SN74AUC2G00DCUR?qs=iO7mgM19OaYDfZvBMneTqA%3D%3D"
+			(at 129.54 53.594 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 53.594 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2871305"
+			(at 129.54 53.594 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "5"
+			(uuid "680ed330-e5a5-47d4-9782-b30cbbbe0fa9")
+		)
+		(pin "1"
+			(uuid "de4d2421-e460-438d-b000-37f1f87c504f")
+		)
+		(pin "7"
+			(uuid "0eb8ab47-5aae-4ce6-bf16-09c1eadac6c5")
+		)
+		(pin "4"
+			(uuid "234e0689-3cb5-4667-9b2e-189eebb73291")
+		)
+		(pin "2"
+			(uuid "6f278ec3-7ddf-462d-9113-39a5373643c4")
+		)
+		(pin "6"
+			(uuid "03d6ee20-cfb7-4c31-afb9-10f56402cc75")
+		)
+		(pin "3"
+			(uuid "c1611966-e988-4801-83b8-3c562c8b181f")
+		)
+		(pin "8"
+			(uuid "87af4e23-5181-4b89-b7c0-136197aef185")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40/e50f6503-eb37-4473-92af-538070d1ac73"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xGxx:74AHC2G00")
+		(at 32.766 29.718 90)
+		(unit 3)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6d0c3adf-314d-473a-a088-694228666eb2")
+		(property "Reference" "U3"
+			(at 32.766 20.066 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SN74AUC2G00DCUR"
+			(at 32.766 22.606 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm"
+			(at 32.766 29.718 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.es/ProductDetail/Texas-Instruments/SN74AUC2G00DCUR?qs=iO7mgM19OaYDfZvBMneTqA%3D%3D"
+			(at 32.766 29.718 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 32.766 29.718 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2871305"
+			(at 32.766 29.718 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "5"
+			(uuid "680ed330-e5a5-47d4-9782-b30cbbbe0faa")
+		)
+		(pin "1"
+			(uuid "de4d2421-e460-438d-b000-37f1f87c5050")
+		)
+		(pin "7"
+			(uuid "0eb8ab47-5aae-4ce6-bf16-09c1eadac6c6")
+		)
+		(pin "4"
+			(uuid "234e0689-3cb5-4667-9b2e-189eebb73292")
+		)
+		(pin "2"
+			(uuid "6f278ec3-7ddf-462d-9113-39a5373643c5")
+		)
+		(pin "6"
+			(uuid "03d6ee20-cfb7-4c31-afb9-10f56402cc76")
+		)
+		(pin "3"
+			(uuid "c1611966-e988-4801-83b8-3c562c8b1820")
+		)
+		(pin "8"
+			(uuid "87af4e23-5181-4b89-b7c0-136197aef186")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40/e50f6503-eb37-4473-92af-538070d1ac73"
+					(reference "U3")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xGxx:74AHC2G00")
+		(at 161.798 70.866 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fd7072df-ce2c-4b30-86a2-d12fb2561149")
+		(property "Reference" "U3"
+			(at 159.766 70.866 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SN74AUC2G00DCUR"
+			(at 160.5169 63.754 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm"
+			(at 161.798 70.866 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.es/ProductDetail/Texas-Instruments/SN74AUC2G00DCUR?qs=iO7mgM19OaYDfZvBMneTqA%3D%3D"
+			(at 161.798 70.866 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 161.798 70.866 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2871305"
+			(at 161.798 70.866 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "5"
+			(uuid "680ed330-e5a5-47d4-9782-b30cbbbe0fab")
+		)
+		(pin "1"
+			(uuid "de4d2421-e460-438d-b000-37f1f87c5051")
+		)
+		(pin "7"
+			(uuid "0eb8ab47-5aae-4ce6-bf16-09c1eadac6c7")
+		)
+		(pin "4"
+			(uuid "234e0689-3cb5-4667-9b2e-189eebb73293")
+		)
+		(pin "2"
+			(uuid "6f278ec3-7ddf-462d-9113-39a5373643c6")
+		)
+		(pin "6"
+			(uuid "03d6ee20-cfb7-4c31-afb9-10f56402cc77")
+		)
+		(pin "3"
+			(uuid "c1611966-e988-4801-83b8-3c562c8b1821")
+		)
+		(pin "8"
+			(uuid "87af4e23-5181-4b89-b7c0-136197aef187")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40/e50f6503-eb37-4473-92af-538070d1ac73"
+					(reference "U3")
+					(unit 2)
+				)
+			)
+		)
+	)
+)

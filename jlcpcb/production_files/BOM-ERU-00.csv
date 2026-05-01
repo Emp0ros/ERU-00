@@ -1,0 +1,13 @@
+Comment,Designator,Footprint,LCSC,Quantity
+0R,R22,R_0402_1005Metric,C17168,1
+100nF,"C3,C4,C5,C8",C_0402_1005Metric,C1525,4
+10kR,"R11,R12,R13,R14,R15,R16,R17,R18,R19,R20,R21",R_0402_1005Metric,C25744,11
+4.7uF,"C6,C7",C_0402_1005Metric,C23733,2
+CJS-1201TA,SW1,Nidec_Copal_CAS-120A,C2921632,1
+SN74AUC2G00DCUR,U3,SSOP-8_2.95x2.8mm_P0.65mm,C2871305,1
+Conn_01x01_Pin,J1,TestPoint_THTPad_1.0x1.0mm_Drill0.5mm,,1
+GND,J8,TestPoint_Pad_D2.0mm,,1
+Conn_01x01_Pin,J10,TestPoint_THTPad_1.0x1.0mm_Drill0.5mm,,1
+Conn_01x01_Pin,J17,TestPoint_THTPad_1.0x1.0mm_Drill0.5mm,,1
+1V8,J19,TestPoint_Pad_D2.0mm,,1
+3V3,J27,TestPoint_Pad_D2.0mm,,1

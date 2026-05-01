@@ -1,0 +1,2811 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "43dddd8d-7412-43cd-ac87-4e710171ba40")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Conn_01x01_Pin_1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x01_Pin"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x01, script generated"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x01_Pin_1_1_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:Conn_01x01_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x01_Pin"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x01, script generated"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x01_Pin_1_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "POW OK"
+		(exclude_from_sim no)
+		(at 217.17 52.324 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "3a4d0804-9121-45bf-a846-ab14579296d2")
+	)
+	(text "I2C CLK"
+		(exclude_from_sim no)
+		(at 216.916 44.704 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4e35cf0a-6c30-48c9-9013-50dfbe737710")
+	)
+	(text "I2C DATA"
+		(exclude_from_sim no)
+		(at 217.424 47.244 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5e08e67c-774e-4fc0-8ad8-559187d8fbc5")
+	)
+	(text "SB INT"
+		(exclude_from_sim no)
+		(at 216.662 54.864 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f26c3ac8-2d6e-4a44-9afa-d079800a4742")
+	)
+	(text_box "Power"
+		(exclude_from_sim no)
+		(at 49.022 116.84 0)
+		(size 17.272 16.256)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "a8653154-85c5-4d26-8c0b-7c842508f2bd")
+	)
+	(wire
+		(pts
+			(xy 212.852 50.546) (xy 227.076 50.546)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "085076f7-6efc-41c7-985a-29dbf9d79bde")
+	)
+	(wire
+		(pts
+			(xy 212.852 48.006) (xy 227.076 48.006)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fabf929-4838-4c5d-9b93-9409f8fd35bc")
+	)
+	(wire
+		(pts
+			(xy 212.852 45.466) (xy 227.076 45.466)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3066c374-4e1f-40e5-ba82-3108dddb3eb8")
+	)
+	(wire
+		(pts
+			(xy 67.056 100.838) (xy 81.28 100.838)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3528256b-e1bd-4577-895a-4e7183989288")
+	)
+	(wire
+		(pts
+			(xy 58.166 122.174) (xy 61.722 122.174)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53df4d78-9ca0-473f-a2dd-f3ab951ec0a8")
+	)
+	(wire
+		(pts
+			(xy 58.166 129.794) (xy 61.595 129.794)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "582ea966-72d8-49bb-9697-edff6bafe4c8")
+	)
+	(wire
+		(pts
+			(xy 85.852 56.388) (xy 67.564 56.388)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6243863a-4881-4981-ae45-90416777fff6")
+	)
+	(wire
+		(pts
+			(xy 67.564 63.246) (xy 80.772 63.246)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6545d6cd-80c6-4d0f-a8dc-3b1bc707f9e9")
+	)
+	(wire
+		(pts
+			(xy 212.852 42.926) (xy 227.076 42.926)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "675fb241-ceca-40e0-b2af-3f2bbe2483f9")
+	)
+	(wire
+		(pts
+			(xy 244.602 62.738) (xy 257.429 62.738)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "805dd402-df62-42c5-86a7-7be0e7e742aa")
+	)
+	(wire
+		(pts
+			(xy 212.852 53.086) (xy 227.076 53.086)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a81c9482-4a10-489d-bea5-b42b8799fa17")
+	)
+	(wire
+		(pts
+			(xy 235.966 38.1) (xy 235.966 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abe130c4-cd64-4abf-9104-35e18b20f9a6")
+	)
+	(wire
+		(pts
+			(xy 227.076 62.738) (xy 214.249 62.738)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c57428b8-6777-47f4-acc3-371c057a3780")
+	)
+	(wire
+		(pts
+			(xy 67.564 60.96) (xy 80.772 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbc9107e-f148-4b33-91bb-0fbd924f9412")
+	)
+	(wire
+		(pts
+			(xy 58.166 125.984) (xy 61.722 125.984)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cea5feda-ecc3-4c95-b905-50ea0b5f7d5e")
+	)
+	(wire
+		(pts
+			(xy 67.056 98.806) (xy 80.391 98.806)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d44e6400-e494-4544-a41f-84ab18c892a5")
+	)
+	(wire
+		(pts
+			(xy 67.056 90.932) (xy 85.852 90.932)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d71673c8-9d23-4b02-be08-d5ec5320f7e2")
+	)
+	(wire
+		(pts
+			(xy 85.852 56.388) (xy 85.852 90.932)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8df1b57-116d-4e03-8583-042c88a176fe")
+	)
+	(wire
+		(pts
+			(xy 212.852 55.626) (xy 227.076 55.626)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed29263e-5657-4304-bf88-5bd274d6ea8e")
+	)
+	(label "GND"
+		(at 80.391 98.806 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2802b4e6-1064-4be2-8ca1-7ef0b379b22a")
+	)
+	(label "GND"
+		(at 235.966 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "37f9cc46-4668-44ae-a305-10be637eada8")
+	)
+	(label "1V8"
+		(at 81.28 100.838 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3d072d21-fb09-45ae-a319-f29f44abc0e0")
+	)
+	(label "3V3"
+		(at 257.429 62.738 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5779aeb2-9650-46f9-9005-b52ce2f57f68")
+	)
+	(label "GND"
+		(at 61.722 122.174 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "58bab1b3-dc49-4ab4-8351-ef382abdbea4")
+	)
+	(label "3V3"
+		(at 61.595 129.794 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "61a17aab-e030-4c13-aba7-174192700933")
+	)
+	(label "1V8"
+		(at 214.249 62.738 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "62c9caef-957b-4e51-bcb9-ff8e7e12fd66")
+	)
+	(label "I2C DATA0"
+		(at 67.564 34.036 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6d265223-2cd7-4ed5-8c85-b56ba4b974f4")
+	)
+	(label "GND"
+		(at 80.772 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a21456fe-ff2b-4ab4-b5df-1f88623d60c7")
+	)
+	(label "1V8"
+		(at 61.722 125.984 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c0fafe29-e34f-4422-9055-2efb1d64dc9c")
+	)
+	(label "I2C DATA0"
+		(at 212.852 42.926 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 18 83 177 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d79320c3-1c81-41ac-a9a4-d0d2ebf2c76e")
+	)
+	(label "1V8"
+		(at 80.772 63.246 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e947f2d3-54b4-414e-a51b-9bc2ed599759")
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 207.772 45.466 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "020c7eae-b280-4450-8a5d-73f04a998cfd")
+		(property "Reference" "J2"
+			(at 205.486 45.466 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 208.407 42.672 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 207.772 45.466 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.772 45.466 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 207.772 45.466 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "68a93255-42f8-4cbe-9699-907b5773c93a")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 72.644 69.342 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "2a6b497e-81de-47d4-9a63-e9c647e2989e")
+		(property "Reference" "J7"
+			(at 71.628 70.866 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "CLK_SB"
+			(at 76.454 68.326 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 72.644 69.342 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.644 69.342 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 72.644 69.342 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fbe30354-af48-418c-97f5-a68fafa67fff")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 72.644 40.132 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "2c5db05c-ce16-4d72-af68-9c90d6547b66")
+		(property "Reference" "J11"
+			(at 71.628 38.608 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 81.28 40.132 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 72.644 40.132 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.644 40.132 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 72.644 40.132 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "861b711e-39c9-4ed6-9b05-a2d4b99df146")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 53.086 129.794 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "308ee326-b3f9-4535-8773-788acb537587")
+		(property "Reference" "J27"
+			(at 53.721 124.206 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "3V3"
+			(at 53.721 126.746 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 53.086 129.794 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.086 129.794 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 53.086 129.794 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7569e517-a9a8-4afd-9eac-5c4e8efc1386")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 249.682 58.166 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "456ac194-670a-465b-8569-90f4b6d0d907")
+		(property "Reference" "J25"
+			(at 252.603 58.039 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "B7"
+			(at 251.714 58.166 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 249.682 58.166 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 249.682 58.166 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 249.682 58.166 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "33327664-a36e-42ff-8c12-ab9d3f5dab0e")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 249.682 45.466 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "46df4d2c-4aff-4024-b818-61b61a57ef24")
+		(property "Reference" "J21"
+			(at 252.476 45.466 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "B2"
+			(at 251.587 45.466 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 249.682 45.466 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 249.682 45.466 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 249.682 45.466 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3effbf80-230c-4808-a470-a74c80af3994")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 207.772 50.546 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "48defecb-c5da-4d7a-8ed0-044ad255761f")
+		(property "Reference" "J4"
+			(at 205.74 50.292 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 208.407 47.752 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 207.772 50.546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.772 50.546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 207.772 50.546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f781a83d-b3af-4a7a-bea5-f391b6a879fc")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 53.086 125.984 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "543b839a-c52e-40c8-9158-85e03faf7dc4")
+		(property "Reference" "J19"
+			(at 53.721 120.904 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "1V8"
+			(at 53.721 123.444 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 53.086 125.984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.086 125.984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 53.086 125.984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f5625768-399c-477a-8e1f-b9eca4d2b3af")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 72.136 87.884 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "56b161bc-0999-4434-a389-0fa7bfdfc9fc")
+		(property "Reference" "J1"
+			(at 74.041 87.884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 71.501 85.344 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 72.136 87.884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.136 87.884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 72.136 87.884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "34b4073f-4bf6-45b1-9a5c-b79d5d692bfe")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 207.772 48.006 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "5b57bd8f-17fd-439e-bf1b-bdd347b9fdb2")
+		(property "Reference" "J3"
+			(at 205.74 47.752 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 208.407 45.212 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 207.772 48.006 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.772 48.006 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 207.772 48.006 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0834bbf4-9536-4ac1-8c68-f09aa8038c9e")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 72.644 52.324 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "63bad3be-bab0-4e8f-91e0-6a0cb57ce88e")
+		(property "Reference" "J16"
+			(at 72.136 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 72.009 49.784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 72.644 52.324 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.644 52.324 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 72.644 52.324 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "861b711e-39c9-4ed6-9b05-a2d4b99df147")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 249.682 55.118 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "824a0f33-1bca-4918-92b4-3e55231dd67a")
+		(property "Reference" "J24"
+			(at 252.476 55.118 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "B6"
+			(at 251.714 55.118 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 249.682 55.118 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 249.682 55.118 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 249.682 55.118 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f6719d08-e3bc-4498-b266-9d2c7a75bf28")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Conn_01x01_Pin_1")
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 72.644 34.036 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "869750f8-eea0-4056-b5d2-d92939be935f")
+		(property "Reference" "J9"
+			(at 71.628 32.512 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "DAT0"
+			(at 72.009 31.242 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 72.644 34.036 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.644 34.036 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 72.644 34.036 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0ec67123-7974-4bd8-a315-13cd9e54948d")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 249.682 52.07 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "96fcb4b7-ac63-4c0c-b344-7340efc3eb9d")
+		(property "Reference" "J23"
+			(at 252.603 51.816 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "B5"
+			(at 251.587 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 249.682 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 249.682 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 249.682 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2def07fb-c93a-4745-b269-d4fb93f4d1e2")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 249.682 48.768 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "987a40ee-1ec0-4b08-81b8-527b2a024268")
+		(property "Reference" "J22"
+			(at 252.222 48.768 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "B3"
+			(at 251.714 48.768 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 249.682 48.768 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 249.682 48.768 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 249.682 48.768 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "42146201-3d70-4bae-9f76-74dfe14e6368")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 72.644 37.084 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9d347e54-c9bb-4ff9-9aec-e3e0f8433e1a")
+		(property "Reference" "J10"
+			(at 72.39 35.814 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 72.009 34.798 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 72.644 37.084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.644 37.084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 72.644 37.084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "861b711e-39c9-4ed6-9b05-a2d4b99df148")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 249.682 42.926 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "ca5c9706-dca1-47d6-a97e-229308e23a09")
+		(property "Reference" "J20"
+			(at 249.174 41.402 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "B1"
+			(at 251.46 42.926 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 249.682 42.926 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 249.682 42.926 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 249.682 42.926 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "93aee074-6500-4535-b0a1-f1af2ad8629f")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 72.644 47.752 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "cf358c35-c6c4-4e53-b674-960e0c1d85a8")
+		(property "Reference" "J14"
+			(at 72.136 46.228 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 72.009 45.212 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 72.644 47.752 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.644 47.752 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 72.644 47.752 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "861b711e-39c9-4ed6-9b05-a2d4b99df149")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 207.772 55.626 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "d2360458-063e-4734-92f0-517a47b7579b")
+		(property "Reference" "J6"
+			(at 205.74 55.626 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 208.407 52.832 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 207.772 55.626 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.772 55.626 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 207.772 55.626 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a1ad1a6d-5e00-40d6-9b4d-ea223686fb6a")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 72.644 49.784 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "d6380ce9-7ac3-4ff0-b6e7-d4017321d50b")
+		(property "Reference" "J15"
+			(at 72.136 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 72.009 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 72.644 49.784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.644 49.784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 72.644 49.784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "861b711e-39c9-4ed6-9b05-a2d4b99df14a")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 207.772 53.086 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "d6dabc85-100d-4bba-819c-d52c95a62628")
+		(property "Reference" "J5"
+			(at 205.74 53.086 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 208.407 50.292 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 207.772 53.086 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.772 53.086 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 207.772 53.086 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8769b6ce-3517-4310-b853-1d98469fcb2c")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 53.086 122.174 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "df3eab1d-c548-4a49-9213-3f15513e5b75")
+		(property "Reference" "J8"
+			(at 53.721 117.348 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 53.721 119.888 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 53.086 122.174 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.086 122.174 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 53.086 122.174 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5e5ab757-0d00-46a7-acd8-e9444cb27337")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 72.136 93.726 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e1301414-ffca-415f-b647-198a5637283a")
+		(property "Reference" "J17"
+			(at 74.422 93.726 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 76.708 95.504 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 72.136 93.726 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.136 93.726 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 72.136 93.726 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "861b711e-39c9-4ed6-9b05-a2d4b99df14b")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 72.644 45.72 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "ec905bff-0c34-4706-bd3b-6f29b8b552f3")
+		(property "Reference" "J13"
+			(at 72.136 44.196 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 72.009 42.926 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 72.644 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.644 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 72.644 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "861b711e-39c9-4ed6-9b05-a2d4b99df14c")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 72.644 42.926 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "eec33608-19f8-4097-b6e4-8e724aad6932")
+		(property "Reference" "J12"
+			(at 72.136 41.656 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 72.009 39.878 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 72.644 42.926 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.644 42.926 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 72.644 42.926 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "861b711e-39c9-4ed6-9b05-a2d4b99df14d")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 72.644 58.42 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "f64d2913-40cf-4d5a-8195-5f71bc192ac5")
+		(property "Reference" "J18"
+			(at 74.676 57.912 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 72.009 55.372 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 72.644 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.644 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 72.644 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "861b711e-39c9-4ed6-9b05-a2d4b99df14e")
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(reference "J18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 48.768 31.496)
+		(size 18.796 39.878)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "40e37369-07e8-4581-aaa1-7ee5fe949de7")
+		(property "Sheetname" "EMMC"
+			(at 48.768 30.7844 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "emmc.kicad_sch"
+			(at 48.768 71.9586 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "CLK" input
+			(at 67.564 69.342 0)
+			(uuid "ddd267aa-3fff-4bdf-b0d0-dab82c75c624")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DAT2" input
+			(at 67.564 40.132 0)
+			(uuid "28742db3-c719-4a31-bffc-3bf0ff913dbb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DAT0" input
+			(at 67.564 34.036 0)
+			(uuid "6a4ee305-12d7-479e-8d1b-6de6b288bc71")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DAT3" input
+			(at 67.564 42.926 0)
+			(uuid "a68685fb-a89f-4d28-a801-a25b35da7888")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VCC" input
+			(at 67.564 63.246 0)
+			(uuid "40614120-881c-4717-91fa-e55528cb356d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 67.564 60.96 0)
+			(uuid "18d40bc5-730b-404e-b1a5-87b4609306c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DAT1" input
+			(at 67.564 37.084 0)
+			(uuid "141b6dfc-e23d-431a-9ab0-b3dcab3755e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CMD" input
+			(at 67.564 58.42 0)
+			(uuid "55989713-b47e-4db6-b1f3-ee2dea4c6f39")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DAT4" input
+			(at 67.564 45.72 0)
+			(uuid "0ac0ff36-946c-4fc4-84aa-0a4cddcc3356")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DAT5" input
+			(at 67.564 47.752 0)
+			(uuid "11d35dba-db9d-4636-96ae-f023dab32ff1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DAT6" input
+			(at 67.564 49.784 0)
+			(uuid "046719ef-5293-451f-88e1-af1dde20853d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DAT7" input
+			(at 67.564 52.324 0)
+			(uuid "9a631d39-7c33-4d15-a5e3-77124d4c39be")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RST" input
+			(at 67.564 56.388 0)
+			(uuid "1f2e1e02-4a7f-4a0d-8977-b7c5e713ef92")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 227.076 38.1)
+		(size 17.526 28.194)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "8cf55dc7-bc7e-45b7-a82f-d12d407fa91a")
+		(property "Sheetname" "Vltg Level"
+			(at 225.552 37.338 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Vltg_Level.kicad_sch"
+			(at 227.076 66.8786 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "GND" input
+			(at 235.966 38.1 90)
+			(uuid "1f6b5270-a1c8-472b-b1db-87cc59e251e5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "B6" input
+			(at 244.602 55.118 0)
+			(uuid "325d4452-dd44-4c74-821b-8eecf12d2d3b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "B7" input
+			(at 244.602 58.166 0)
+			(uuid "6447efb4-8230-46b1-ab94-c6a2e631ac45")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "A5" input
+			(at 227.076 50.546 180)
+			(uuid "715a0874-735d-4437-ba4e-898998f89f0b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "A7" input
+			(at 227.076 55.626 180)
+			(uuid "e1fb5f4a-9679-40ed-b3bb-f2f4b4a19e8c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "A6" input
+			(at 227.076 53.086 180)
+			(uuid "f16d164c-0ea0-47f3-a7e6-69a2a8eed557")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "B1" input
+			(at 244.602 42.926 0)
+			(uuid "e0e86f5f-7405-42b6-8c15-0d8fbaef4f0d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "B2" input
+			(at 244.602 45.466 0)
+			(uuid "76795df3-41e5-459f-bc58-0ecb781cf28a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "B3" input
+			(at 244.602 48.768 0)
+			(uuid "d5fe63b9-065b-406b-96e6-6c677bf9b67c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "B5" input
+			(at 244.602 52.07 0)
+			(uuid "7a25a439-4b7b-4c6b-9bfd-d7dd413b6c4c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "A3" input
+			(at 227.076 48.006 180)
+			(uuid "d530a637-e3ed-4cf2-b0be-d2224d93018e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VA" input
+			(at 227.076 62.738 180)
+			(uuid "36a2e2be-e4be-4dff-b809-0e885f5b5f78")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "A2" input
+			(at 227.076 45.466 180)
+			(uuid "9d91a14e-099e-4da7-ab2c-850522e99c75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VB" input
+			(at 244.602 62.738 0)
+			(uuid "286dac08-c8e4-4136-844e-9d625d736b36")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "A1" input
+			(at 227.076 42.926 180)
+			(uuid "b075c623-4c58-4ff3-86f2-6080641c7668")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 48.768 86.106)
+		(size 18.288 18.034)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "e50f6503-eb37-4473-92af-538070d1ac73")
+		(property "Sheetname" "E_CLK"
+			(at 48.768 85.3944 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "E_CLK.kicad_sch"
+			(at 48.768 104.7246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "VCC" input
+			(at 67.056 100.838 0)
+			(uuid "dc75d9c5-a544-4ce1-a9e1-68f79329550d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 67.056 98.806 0)
+			(uuid "443cc2a8-28ae-445f-a762-6f5f97e0c7c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SB_IN_RST" input
+			(at 67.056 93.726 0)
+			(uuid "feda4f51-ee40-4a8b-827b-c4068750bd6f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EMMC_2_RST" input
+			(at 67.056 90.932 0)
+			(uuid "45a5554e-81e8-463c-8be1-f3df71b328f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EMMC_1_RST" input
+			(at 67.056 87.884 0)
+			(uuid "81b0afeb-de8a-4470-8564-63831342fd5b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "ERU-00"
+				(path "/43dddd8d-7412-43cd-ac87-4e710171ba40"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
